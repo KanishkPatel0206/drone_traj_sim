@@ -1,7 +1,6 @@
 from pysimverse import Drone
 import time
 
-from zmq.ssh import forward
 
 drone = Drone()
 drone.connect()

@@ -1,109 +1,39 @@
-# 🚁 Drone Trajectory Simulation
+# Drone Trajectory Simulation
 
-## 📌 Overview
-This project demonstrates basic drone control using the `pysimverse` simulation environment. The drone performs takeoff, speed adjustment, and iterative forward and lateral movements to create a diagonal trajectory pattern.  
-It serves as a foundational step toward building autonomous drone systems involving path planning, environment mapping, and computer vision.
+First steps in flying a simulated drone from Python with `pysimverse`: a scripted diagonal flight, and live keyboard control.
 
----
+## Run it
 
-## 🎯 Features
-- Drone connection and initialization  
-- Controlled takeoff to a specified altitude  
-- Speed tuning for optimized motion  
-- Iterative forward and right movement  
-- Approximate diagonal trajectory generation  
-- Safe landing execution  
+Install and open the PySimverse simulator, then:
 
----
-
-## 🧠 Learning Outcomes
-- Understanding drone control APIs  
-- Basics of motion planning in 2D space  
-- Sequential vs combined movement concepts  
-- Simulation-based testing for robotics  
-
----
-
-## 🎥 Demo
-
-### 🔹 Video Demo
-<!-- Replace with your video link -->
-[Watch Demo](#)
-
----
-
-### 🔹 GIF Preview
-<!-- Add your GIF inside assets folder -->
-![Drone Simulation](assets/demo.gif)
-
----
-
-### 🔹 Screenshots
-<img src="assets/image1.png" width="400"/>
-<img src="assets/image2.png" width="400"/>
-
----
-
-## 🛠️ Tech Stack
-- Python  
-- PySimVerse  
-
----
-
-## 📂 Project Structure
-
-```
-drone_traj_sim/
-│── main.py
-│── README.md
-│── .gitignore
-│── LICENSE
-│── assets/
-│   ├── demo.gif
-│   ├── image1.png
-│   └── image2.png
-```
-
----
-
-## 🚀 How to Run
-
-### 1. Clone the repository
 ```bash
 git clone https://github.com/KanishkPatel0206/drone_traj_sim.git
 cd drone_traj_sim
-```
-
-### 2. Install dependencies
-```bash
 pip install pysimverse
+python first_flight.py     # scripted flight
+python teleop_key.py       # keyboard control
 ```
 
-### 3. Run the script
-```bash
-python main.py
-```
+## What the scripts do
 
----
+- **`first_flight.py`** takes off, then repeats short forward and right moves nine times. Together they make a staircase that approximates a diagonal line. Then it lands.
+- **`teleop_key.py`** flies the drone from the keyboard. Keep its window in front.
 
-## 🔄 Future Improvements
-- True diagonal motion using velocity control  
-- Path planning algorithms (A\*, RRT)  
-- Obstacle avoidance  
-- Voxel-based 3D navigation  
-- Integration with computer vision (YOLO, SLAM)  
+| Key | Action |
+|---|---|
+| `T` / `L` | Take off / land |
+| `W` / `S` | Up / down |
+| `A` / `D` | Turn left / right |
+| Arrow keys | Move forward, back, left, right |
+| `Q` or `Esc` | Land and quit |
 
----
+## Next steps
 
-## 📜 License
-This project is licensed under the [MIT License](LICENSE).
+- Fly a true diagonal with velocity control
+- Avoid obstacles
 
----
+My later drone project, with vision and control, is [Drone_landing_Rl](https://github.com/KanishkPatel0206/Drone_landing_Rl).
 
-## 👨‍💻 Author
-**Kanishk Patel**
+## Licence
 
----
-
-## ⭐ Support
-If you like this project, consider giving it a star ⭐ on [GitHub](https://github.com/KanishkPatel0206/drone_traj_sim)!
+[MIT](LICENSE)
